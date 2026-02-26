@@ -39,7 +39,7 @@
     "oxfmt": "^0.26.0",
     "oxlint": "^1.41.0",
     "postcss": "^8.4.38",
-    "storybook": "^8.1.5",
+    "storybook": "^8.6.17",
     "tailwindcss": "^3.4.3",
     "typescript": "^5.4.5",
     "vite": "^5.2.11",
